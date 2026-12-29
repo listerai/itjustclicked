@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.itjustclicked/shortlists",
+  "title": "itjustclicked",
+  "description": "Find companies by category: shortlists of software, AI tools and agencies grouped by need.",
+  "version": "1.1.1",
+  "websiteUrl": "https://itjustclicked.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://itjustclicked.com/api/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://itjustclicked.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ]
+}
