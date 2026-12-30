@@ -1,5 +1,7 @@
 # itjustclicked MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-listerai-itjustclicked-05cca87f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-listerai-itjustclicked-05cca87f)
+
 Shortlists of software and agencies, grouped by the kind of buyer each one suits.
 
 - **Address:** `https://itjustclicked.com/api/mcp`
